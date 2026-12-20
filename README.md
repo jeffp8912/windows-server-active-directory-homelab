@@ -64,7 +64,7 @@ Practised common service desk tasks using Active Directory Users and Computers (
 
 I tested these changes from the Windows 11 workstation to confirm that account restrictions were working as expected.
 
-![Account Lockout](screenshots/15-account-locked-out.webp)
+![Account Lockout](screenshots/15-account-locked-out.png)
 
 ## 3. File Sharing and NTFS Permissions
 
@@ -104,9 +104,9 @@ Tested the policies on the Windows 11 workstation to confirm that they were bein
 
 ![Control Panel Blocked](screenshots/25-control-panel-blocked.png)
 
-![Desktop Wallpaper Applied](screenshots/28-desktop-wallpaper-policy-applied.webp)
+![Desktop Wallpaper Applied](screenshots/28-desktop-wallpaper-policy-applied.png)
 
-![Successful Drive Mapping](screenshots/30-drive-map-success.webp)
+![Successful Drive Mapping](screenshots/30-drive-map-success.png)
 
 ## 5. DNS and DHCP
 
@@ -122,9 +122,9 @@ During testing, the client initially retained a manually configured IP address. 
 
 I also investigated a DNS resolution issue caused by the client having both NAT and internal network adapters. Further DNS troubleshooting is planned.
 
-![DHCP Scope](screenshots/32-dhcp-scope-range.webp)
+![DHCP Scope](screenshots/32-dhcp-scope-range.png)
 
-![Active DHCP Scope](screenshots/33-dhcp-scope-active.webp)
+![Active DHCP Scope](screenshots/33-dhcp-scope-active.png)
 
 ## 6. PowerShell
 
@@ -150,7 +150,7 @@ Search-ADAccount -AccountDisabled
 Search-ADAccount -LockedOut
 ```
 
-![PowerShell Active Directory Queries](screenshots/36-list-users.webp)
+![PowerShell Active Directory Queries](screenshots/36-list-users.png)
 
 ## Testing and Troubleshooting
 
